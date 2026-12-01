@@ -1,7 +1,7 @@
 {
-  "latestVersion": "0.4.1",
+  "latestVersion": "0.4.2",
   "minimumSupportedVersion": "0.1.0",
   "level": "optional",
-  "message": "좁은 도크에서 세로 배치가 높이를 강제로 늘리지 않도록 내부 스크롤을 추가했습니다.",
+  "message": "카테고리만 변경해도 적용 버튼이 활성화되며, 제목·태그·카테고리 입력란의 편집 단축키가 정상 작동하도록 수정했습니다.",
   "releaseUrl": "https://github.com/TereBin/OBSChzzkLiveEditor-Releases/releases/latest"
 }
